@@ -1,1 +1,118 @@
+HOTEL BOOKING DATA ANALYSIS
+========================================
+DATASET: Hotel Booking Demand
+TOTAL RECORDS: 119,390
+TOTAL COLUMNS: 32
 
+1. HOTEL BOOKING DISTRIBUTION
+----------------------------------------
+
+City Hotel:
+- Bookings: 79,330
+- Contribution: 66.45%
+
+Resort Hotel:
+- Bookings: 40,060
+- Contribution: 33.55%
+
+INSIGHT:
+City Hotels account for approximately two-thirds of all bookings, indicating higher booking volume compared to Resort Hotels.
+
+2. BOOKING CANCELLATION ANALYSIS
+----------------------------------------
+
+Not Canceled:
+- Bookings: 75,166
+- Percentage: 62.96%
+
+Canceled:
+- Bookings: 44,224
+- Percentage: 37.04%
+
+INSIGHT:
+Approximately 37 out of every 100 bookings were canceled. This highlights the importance of monitoring cancellation patterns and reviewing reservation policies.
+
+3. MONTHLY BOOKING CONTRIBUTION
+----------------------------------------
+
+August       : 11.62%
+July         : 10.60%
+May          :  9.88%
+October      :  9.35%
+April        :  9.29%
+June         :  9.16%
+September    :  8.80%
+March        :  8.20%
+February     :  6.76%
+November     :  5.69%
+December     :  5.68%
+January      :  4.97%
+
+Highest Booking Month: August (11.62%)
+Lowest Booking Month: January (4.97%)
+
+INSIGHT:
+August recorded the highest booking contribution, while January recorded the lowest. This indicates seasonal variation in booking demand.
+
+4. BOOKING LEAD TIME ANALYSIS
+----------------------------------------
+
+Average Lead Time: 104.01 days
+
+INSIGHT:
+Customers booked approximately 104 days before their arrival on average, suggesting that advance reservations are common in this dataset.
+
+5. AVERAGE DAILY RATE (ADR)
+----------------------------------------
+
+Overall Average ADR: 101.83
+
+INSIGHT:
+The average daily rate across the dataset was 101.83 in the recorded currency units.
+
+6. LEAD TIME VS ADR CORRELATION
+----------------------------------------
+
+Correlation Coefficient: -0.063
+
+INSIGHT:
+The correlation is very weak and negative, indicating almost no linear relationship between booking lead time and average daily rate.
+
+7. DATA PREPARATION
+----------------------------------------
+
+- Analyzed 119,390 booking records.
+- Identified missing values in four columns.
+- Filled 4 missing children values with 0.
+- Replaced 488 missing country values with "Unknown".
+- Retained missing agent and company identifiers.
+- Created total_nights and booking_status columns.
+
+8. VISUALIZATION SUMMARY
+----------------------------------------
+
+1. Bar Chart – Hotel Booking Distribution
+2. Line Chart – Monthly Booking Trends
+3. Pie Chart – Cancellation Distribution
+4. Histogram – Lead Time Distribution
+5. Scatter Plot – Lead Time vs ADR
+
+All five visualizations were created using Matplotlib and Seaborn and saved as PNG files.
+
+9. BUSINESS RECOMMENDATIONS
+----------------------------------------
+
+- Monitor City Hotel demand and room availability.
+- Investigate the 37.04% booking cancellation rate.
+- Plan resources for high-demand months, especially July and August.
+- Use advance booking patterns to improve reservation planning.
+- Investigate other factors influencing room prices, as lead time has almost no linear correlation with ADR.
+
+10. PROJECT CONCLUSION
+----------------------------------------
+
+The analysis transformed 119,390 hotel booking records into meaningful visual insights.
+
+It identified booking distribution, cancellation patterns, seasonal demand, customer booking behavior, and pricing relationships.
+
+The project demonstrates practical applications of Python, Pandas, Matplotlib, and Seaborn in data analysis and visualization.
