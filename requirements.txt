@@ -1,3 +1,12 @@
-Pandas
-Numpy
-Openpyxl
+## Libraries & Technologies Used
+
+| Technology | Purpose |
+|:---|:---|
+| **Python** | Programming language for data analysis |
+| **Pandas** | Data manipulation and descriptive statistics |
+| **NumPy** | Numerical computations and statistical operations |
+| **OpenPyXL** | Excel file handling |
+| **Matplotlib** | Data visualisation and chart creation |
+| **Seaborn** | Statistical visualisation and correlation heatmaps |
+| **MySQL Workbench** | SQL queries and database analysis |
+| **Google Colab** | Cloud-based Python development environment |
